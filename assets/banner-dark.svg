@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="이유림 AI / Data">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#bg)" stroke="#312E81"/>
+  <g font-family="'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+    <text x="64" y="104" font-size="52" font-weight="700" fill="#EEF2FF">이유림</text>
+    <text x="64" y="146" font-size="22" font-weight="600" fill="#A5B4FC">AI / Data</text>
+    <text x="64" y="186" font-size="18" fill="#9CA3AF">데이터를 분석하고, 모델로 검증하고, 서비스까지 연결합니다.</text>
+  </g>
+  <g stroke="#4338CA" stroke-width="3" stroke-linecap="round">
+    <line x1="726" y1="110" x2="814" y2="110"/>
+    <line x1="866" y1="110" x2="954" y2="110"/>
+    <line x1="1006" y1="110" x2="1094" y2="110"/>
+  </g>
+  <g fill="#0F172A" stroke="#818CF8" stroke-width="3">
+    <circle cx="700" cy="110" r="26"/>
+    <circle cx="840" cy="110" r="26"/>
+    <circle cx="980" cy="110" r="26"/>
+  </g>
+  <circle cx="1120" cy="110" r="26" fill="#818CF8"/>
+  <g font-family="'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="15" font-weight="600" fill="#C7D2FE" text-anchor="middle">
+    <text x="700" y="168">Data</text>
+    <text x="840" y="168">Model</text>
+    <text x="980" y="168">Validate</text>
+    <text x="1120" y="168">Service</text>
+  </g>
+</svg>
