@@ -1,0 +1,26 @@
+{
+  "experiences": [
+    {"id": "bearing-rul",   "name": "Bearing RUL Prediction", "sub": "개인 프로젝트, 시계열 검증"},
+    {"id": "five-weathers", "name": "Five Weathers",          "sub": "팀 → 개인 확장, 최우수상"},
+    {"id": "semi-ai",       "name": "semi-ai · 이브",         "sub": "5인 팀 조장, 2026.10"},
+    {"id": "segnal",        "name": "segnal",                 "sub": "해커톤 팀, 2026.11"},
+    {"id": "jobflow",       "name": "JobFlow",                "sub": "개인 프로젝트, 2026.09"},
+    {"id": "flow-calendar", "name": "Flow Calendar",          "sub": "개인 프로젝트, 직접 사용 중"}
+  ],
+  "skills": [
+    {"name": "Python",              "uses": ["bearing-rul","five-weathers","semi-ai","segnal","jobflow","flow-calendar"]},
+    {"name": "Pandas · NumPy",      "uses": ["bearing-rul","five-weathers"]},
+    {"name": "scikit-learn · XGBoost", "uses": ["bearing-rul","five-weathers"]},
+    {"name": "Time Series · ConvLSTM", "uses": ["bearing-rul","five-weathers"]},
+    {"name": "Survival Analysis",   "uses": ["segnal"]},
+    {"name": "FastAPI",             "uses": ["five-weathers","semi-ai","segnal","jobflow"]},
+    {"name": "PostgreSQL",          "uses": ["five-weathers","semi-ai","jobflow"]},
+    {"name": "RAG · LLM API",       "uses": ["five-weathers","semi-ai","segnal","jobflow","flow-calendar"]},
+    {"name": "React",               "uses": ["five-weathers","segnal","jobflow"]},
+    {"name": "Next.js · three.js",  "uses": ["semi-ai"]},
+    {"name": "Node.js",             "uses": ["five-weathers","semi-ai","segnal","jobflow"]},
+    {"name": "TypeScript",          "uses": ["semi-ai","segnal"]},
+    {"name": "Docker · AWS",        "uses": ["semi-ai"]},
+    {"name": "PySide6 · SQLite",    "uses": ["flow-calendar"]}
+  ]
+}
