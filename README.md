@@ -6,7 +6,7 @@
 </a>
 
 <p>
-  <a href="https://yurim6263.github.io"><img src="https://img.shields.io/badge/Portfolio-yurim6263.github.io-4F46E5?style=flat-square&logo=githubpages&logoColor=white" alt="포트폴리오 사이트"></a>
+  <a href="https://yurim6263.github.io"><img src="https://img.shields.io/badge/Portfolio-yurim6263.github.io-4D7C0F?style=flat-square&logo=githubpages&logoColor=white" alt="포트폴리오 사이트"></a>
   <a href="mailto:dbfla6263@naver.com"><img src="https://img.shields.io/badge/Naver-dbfla6263%40naver.com-03C75A?style=flat-square&logo=naver&logoColor=white" alt="메일 dbfla6263@naver.com"></a>
   <a href="mailto:yr50455148@gmail.com"><img src="https://img.shields.io/badge/Gmail-yr50455148%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="메일 yr50455148@gmail.com"></a>
 </p>

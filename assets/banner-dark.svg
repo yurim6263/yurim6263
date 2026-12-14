@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="이유림 · AI / 데이터 분석. 좋은 숫자보다, 믿을 수 있는 숫자를 만듭니다. 분석·피처, 모델링, 검증, 서비스 연결 네 단계와 각 단계를 증명하는 프로젝트">
-<rect width="1200" height="330" rx="16" fill="#0F1226" stroke="#2A2F57"/>
+<rect width="1200" height="330" rx="16" fill="#0F130B" stroke="#262E1C"/>
 <g font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
-<text x="64" y="66" font-size="18" font-weight="600" fill="#818CF8">이유림 · AI / 데이터 분석</text>
-<text x="64" y="126" font-size="42" font-weight="700" fill="#EEF2FF" letter-spacing="-0.5">좋은 숫자보다, 믿을 수 있는 숫자를 만듭니다.</text>
-<text x="64" y="166" font-size="17" fill="#A3A9C4">분석하고, 모델로 검증하고, 한계까지 적은 뒤 서비스로 연결합니다.</text>
+<text x="64" y="66" font-size="18" font-weight="600" fill="#A3E635">이유림 · AI / 데이터 분석</text>
+<text x="64" y="126" font-size="42" font-weight="700" fill="#F1F6E6" letter-spacing="-0.5">좋은 숫자보다, 믿을 수 있는 숫자를 만듭니다.</text>
+<text x="64" y="166" font-size="17" fill="#A0AA8F">분석하고, 모델로 검증하고, 한계까지 적은 뒤 서비스로 연결합니다.</text>
 </g>
-<line x1="206" y1="232" x2="434" y2="232" stroke="#3C4380" stroke-width="3" stroke-linecap="round"/>
-<line x1="486" y1="232" x2="714" y2="232" stroke="#3C4380" stroke-width="3" stroke-linecap="round"/>
-<line x1="766" y1="232" x2="994" y2="232" stroke="#3C4380" stroke-width="3" stroke-linecap="round"/>
-<circle cx="180" cy="232" r="24" fill="#171B3A" stroke="#818CF8" stroke-width="3"/>
-<g font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" text-anchor="middle"><text x="180" y="238" font-size="17" font-weight="700" fill="#818CF8">1</text><text x="180" y="284" font-size="17" font-weight="700" fill="#EEF2FF">분석 · 피처</text><text x="180" y="306" font-size="14" fill="#A3A9C4">Bearing RUL</text></g>
-<circle cx="460" cy="232" r="24" fill="#171B3A" stroke="#818CF8" stroke-width="3"/>
-<g font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" text-anchor="middle"><text x="460" y="238" font-size="17" font-weight="700" fill="#818CF8">2</text><text x="460" y="284" font-size="17" font-weight="700" fill="#EEF2FF">모델링</text><text x="460" y="306" font-size="14" fill="#A3A9C4">Five Weathers</text></g>
-<circle cx="740" cy="232" r="24" fill="#818CF8" stroke="#818CF8" stroke-width="3"/>
-<g font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" text-anchor="middle"><text x="740" y="238" font-size="17" font-weight="700" fill="#0F1226">3</text><text x="740" y="284" font-size="17" font-weight="700" fill="#EEF2FF">검증</text><text x="740" y="306" font-size="14" fill="#A3A9C4">Bearing RUL · Walk-forward</text></g>
-<circle cx="1020" cy="232" r="24" fill="#171B3A" stroke="#818CF8" stroke-width="3"/>
-<g font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" text-anchor="middle"><text x="1020" y="238" font-size="17" font-weight="700" fill="#818CF8">4</text><text x="1020" y="284" font-size="17" font-weight="700" fill="#EEF2FF">서비스 연결</text><text x="1020" y="306" font-size="14" fill="#A3A9C4">semi-ai</text></g>
+<line x1="206" y1="232" x2="434" y2="232" stroke="#4A5E2A" stroke-width="3" stroke-linecap="round"/>
+<line x1="486" y1="232" x2="714" y2="232" stroke="#4A5E2A" stroke-width="3" stroke-linecap="round"/>
+<line x1="766" y1="232" x2="994" y2="232" stroke="#4A5E2A" stroke-width="3" stroke-linecap="round"/>
+<circle cx="180" cy="232" r="24" fill="#171C10" stroke="#A3E635" stroke-width="3"/>
+<g font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" text-anchor="middle"><text x="180" y="238" font-size="17" font-weight="700" fill="#A3E635">1</text><text x="180" y="284" font-size="17" font-weight="700" fill="#F1F6E6">분석 · 피처</text><text x="180" y="306" font-size="14" fill="#A0AA8F">Bearing RUL</text></g>
+<circle cx="460" cy="232" r="24" fill="#171C10" stroke="#A3E635" stroke-width="3"/>
+<g font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" text-anchor="middle"><text x="460" y="238" font-size="17" font-weight="700" fill="#A3E635">2</text><text x="460" y="284" font-size="17" font-weight="700" fill="#F1F6E6">모델링</text><text x="460" y="306" font-size="14" fill="#A0AA8F">Five Weathers</text></g>
+<circle cx="740" cy="232" r="24" fill="#A3E635" stroke="#A3E635" stroke-width="3"/>
+<g font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" text-anchor="middle"><text x="740" y="238" font-size="17" font-weight="700" fill="#0F130B">3</text><text x="740" y="284" font-size="17" font-weight="700" fill="#F1F6E6">검증</text><text x="740" y="306" font-size="14" fill="#A0AA8F">Bearing RUL · Walk-forward</text></g>
+<circle cx="1020" cy="232" r="24" fill="#171C10" stroke="#A3E635" stroke-width="3"/>
+<g font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" text-anchor="middle"><text x="1020" y="238" font-size="17" font-weight="700" fill="#A3E635">4</text><text x="1020" y="284" font-size="17" font-weight="700" fill="#F1F6E6">서비스 연결</text><text x="1020" y="306" font-size="14" fill="#A0AA8F">semi-ai</text></g>
 </svg>

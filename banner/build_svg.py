@@ -4,10 +4,10 @@ from pathlib import Path
 OUT = Path(__file__).resolve().parent.parent / "assets"
 
 THEMES = {
-    "light": dict(bg="#F8F9FF", line="#DDE1F5", ink="#1E1B4B", accent="#4F46E5",
-                  muted="#5B6475", node="#FFFFFF", on_accent="#FFFFFF", rail="#A5B4FC"),
-    "dark": dict(bg="#0F1226", line="#2A2F57", ink="#EEF2FF", accent="#818CF8",
-                 muted="#A3A9C4", node="#171B3A", on_accent="#0F1226", rail="#3C4380"),
+    "light": dict(bg="#FAFCF5", line="#DFE6CF", ink="#1A2312", accent="#4D7C0F",
+                  muted="#5F6A52", node="#FFFFFF", on_accent="#FFFFFF", rail="#BFD58F"),
+    "dark": dict(bg="#0F130B", line="#262E1C", ink="#F1F6E6", accent="#A3E635",
+                 muted="#A0AA8F", node="#171C10", on_accent="#0F130B", rail="#4A5E2A"),
 }
 
 # (단계, 증명하는 프로젝트, 핵심 단계 여부)
