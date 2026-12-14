@@ -29,7 +29,7 @@
 |:--|:--|:--|:-:|
 | [**Bearing RUL Prediction**](https://yurim6263.github.io/#bearing-rul) | 개인<br>피처 설계, 모델 비교, 검증 | Random split R² 0.998이 **Time-based split에서는 −15.01**. 낙관적 평가를 잡아내고 Walk-forward로 다시 검증(XGBoost 평균 RMSE 약 0.1049), 단일 trajectory라는 한계를 명시 | [GitHub](https://github.com/yurim6263/bearing_rul_prediction) |
 | [**Five Weathers**](https://yurim6263.github.io/#five-weathers) | 팀 → 개인 확장<br>🏆 최종 프로젝트 최우수상<br>기상 전처리, 예측 모델, 시각화 | 직접 구현한 ConvLSTM이 지속성 기준선보다 평균 오차가 **18칸 중 18에서 낮지만 강한 비 탐지는 더 나쁨**. 구간이 겹치는 최적화 이득은 단정하지 않고 근거와 한계를 문서화 | [GitHub](https://github.com/yurim6263/UGV_simulation) |
-| [**semi-ai · AI 운영 비서 "이브"**](https://yurim6263.github.io/#semi-ai) | 5인 팀 (조장)<br>데이터/ML: 가상 데이터 생성기, 실시간 데이터 흐름<br>[시연 영상 하이라이트](https://yurim6263.github.io/#semi-ai) | 같은 seed면 같은 결과를 내는 데이터 생성기로 팀의 DB·화면·AI 비서에 공급. 문서 근거 답변 정답 절 인용 **73/75**, DB 시험 **47/47**, 전 주소 호출 129건 서버 오류 0 (2026-10-25 기록) | [GitHub](https://github.com/Ion-Mill/VF-2) |
+| [**semi-ai · AI 운영 비서 "이브"**](https://yurim6263.github.io/#semi-ai) | 5인 팀 (조장)<br>데이터/ML: 가상 데이터 생성기, 실시간 데이터 흐름 | 같은 seed면 같은 결과를 내는 데이터 생성기로 팀의 DB·화면·AI 비서에 공급. 문서 근거 답변 정답 절 인용 **73/75**, DB 시험 **47/47**, 전 주소 호출 129건 서버 오류 0 (2026-10-25 기록) | [GitHub](https://github.com/Ion-Mill/VF-2) |
 
 이름을 누르면 포트폴리오 사이트에서 문제와 해결 과정을 볼 수 있어요.
 
@@ -37,7 +37,7 @@
 
 - [**segnal**](https://github.com/yurim6263/segnal) · K-뉴딜 해커톤 팀(AI·Data 담당): 연주기 냉각수 누수 확률 예측. 일 단위 백테스트 AUC 0.67(톤수 순 교체 0.52), 합성 데이터 기준임을 먼저 밝히고 한계를 기록
 - [**JobFlow**](https://github.com/yurim6263/jobflow) · 개인: 채용공고를 지원 프로젝트로 관리하는 AI 기반 취업 준비 워크스페이스 (React · FastAPI · Supabase)
-- [**Flow Calendar**](https://github.com/yurim6263/flowcalendar) · 개인, 직접 사용 중: 로컬 우선 Windows 데스크톱 캘린더 (PySide6 · SQLite)
+- [**Flow Calendar**](https://github.com/yurim6263/flowcalendar) · 개인 · 2026.10: 직접 사용하는 로컬 우선 Windows 데스크톱 캘린더 (PySide6 · SQLite)
 
 ## 🔬 연구 · 수상 · 교육
 

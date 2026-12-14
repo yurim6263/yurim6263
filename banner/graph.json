@@ -5,7 +5,7 @@
     {"id": "semi-ai",       "name": "semi-ai · 이브",         "sub": "5인 팀 조장, 2026.10"},
     {"id": "segnal",        "name": "segnal",                 "sub": "해커톤 팀, 2026.11"},
     {"id": "jobflow",       "name": "JobFlow",                "sub": "개인 프로젝트, 2026.09"},
-    {"id": "flow-calendar", "name": "Flow Calendar",          "sub": "개인 프로젝트, 직접 사용 중"}
+    {"id": "flow-calendar", "name": "Flow Calendar",          "sub": "개인 프로젝트, 2026.10"}
   ],
   "skills": [
     {"name": "Python",              "uses": ["bearing-rul","five-weathers","semi-ai","segnal","jobflow","flow-calendar"]},
