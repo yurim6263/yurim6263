@@ -60,4 +60,3 @@
 ## 🌱 지금 하는 것
 
 - 🛠️ [mes-project](https://github.com/yurim6263/mes-project): 설비 데이터를 작업지시·자재 LOT와 연결해 불량을 역추적하는 미니 MES (진행 중)
-- 🔧 Five Weathers를 FastAPI·PostgreSQL 기반으로 재구현하며 Backend·DB 영역 확장
